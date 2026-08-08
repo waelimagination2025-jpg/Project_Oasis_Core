@@ -1,0 +1,31 @@
+## Ignore build outputs
+/bin/
+/obj/
+/out/
+
+# VS Code
+/.vscode/
+
+# Visual Studio
+/.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Rider
+.idea/
+
+# OS files
+.DS_Store
+
+# Packaging
+Project_Oasis_Final_Build.zip
+*.zip
+
+# Secrets
+.env
+
+# Godot generated import cache
+.godot/
+
