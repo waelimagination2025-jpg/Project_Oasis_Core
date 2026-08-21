@@ -1,0 +1,3 @@
+﻿C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\GenerativeCinemaAutopilot.cs:50:             if (what == Godot.NotificationConstants.NotificationWMCloseRequest)
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSovereignEcosystemFinalizer.cs:103:             if (what == Godot.NotificationConstants.NotificationWMCloseRequest)
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\PerpetualCosmicFactoryEngine.cs:66:                         if (what == Godot.NotificationConstants.NotificationWMCloseRequest)

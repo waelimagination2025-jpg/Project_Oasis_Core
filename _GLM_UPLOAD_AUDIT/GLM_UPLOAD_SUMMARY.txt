@@ -1,0 +1,46 @@
+﻿============================================================
+OASIS — GLM 5.2 UPLOAD AUDIT
+============================================================
+
+SCAN ROOT
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build
+
+HARD FILE LIMIT
+50 MB per file
+
+TOTAL FILES SCANNED
+2164
+
+FILES <= 50 MB
+2164
+
+FILES > 50 MB
+0
+
+SOURCE / CONFIGURATION FILES
+1405
+
+RECOMMENDED GLM UPLOAD CANDIDATES
+1405
+
+------------------------------------------------------------
+GENERATED REPORTS
+------------------------------------------------------------
+
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_UPLOAD_AUDIT\OASIS_FILE_INVENTORY.csv
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_UPLOAD_AUDIT\GLM_UPLOAD_CANDIDATES.csv
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_UPLOAD_AUDIT\OVER_50MB_FILES.csv
+
+------------------------------------------------------------
+UPLOAD POLICY
+------------------------------------------------------------
+
+1. Never upload files larger than 50 MB.
+2. Prioritize .cs, .csproj, .sln, .gd, .json, .yaml, .yml, .md.
+3. Prioritize architecture/specification/documentation files.
+4. Avoid bin/, obj/, .godot/, .git/, node_modules/.
+5. Avoid generated binaries and media unless specifically required.
+6. Upload dependency/project manifests before large source collections.
+7. Preserve relative folder structure when uploading source files.
+
+============================================================

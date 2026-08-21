@@ -1,29 +1,25 @@
-using System;
-using System.Runtime.CompilerServices;
+﻿using System;
 using System.Text;
-using Oasis.Core.Security;
-
-namespace Oasis.Core.Bootstrap
+using Oasis.Core.Security.Credentials;
+namespace Oasis.Core.Initialization.Bootstrap
 {
-    public static class OasisBootstrapper
+    public sealed class OasisBootstrapper
     {
-        [ModuleInitializer]
-        public static void Init()
-        {
-            try
-            {
-                string b64 = Environment.GetEnvironmentVariable("OASIS_VAULT_SECRET_B64");
-                if (!string.IsNullOrWhiteSpace(b64))
-                {
-                    byte[] raw = Convert.FromBase64String(b64);
-                    OasisSecretVault.Instance.InjectAuthoritativeSecret(raw, "SOVEREIGN_SYSTEM_BOOTSTRAP_VALID_2026");
-                }
-            }
-            catch (Exception ex)
-            {
-                // Do not crash startup for lack of secrets; log for operator visibility
-                Console.WriteLine($"[OasisBootstrapper] Failed to inject secrets: {ex.Message}");
-            }
+        private static readonly Lazy<OasisBootstrapper> _instance = new Lazy<OasisBootstrapper>(() => new OasisBootstrapper());
+        public static OasisBootstrapper Instance => _instance.Value;
+        private const string Token = 'SOVEREIGN_SYSTEM_BOOTSTRAP_VALID_2026';
+        private bool _ready = false;
+        private OasisBootstrapper() {}
+        public bool ExecuteSystemBootstrap() {
+            if (_ready) return true;
+            string b64 = OasisCredentialProvider.GetBearerToken('VAULT_SECRET_B64');
+            if (string.IsNullOrEmpty(b64)) return false;
+            try {
+                string d = Encoding.UTF8.GetString(Convert.FromBase64String(b64));
+                if (d.Contains(Token)) { _ready = true; Console.WriteLine('[BOOTSTRAP] 👑 System stabilized 100%.'); return true; }
+            } catch { }
+            return false;
         }
+        public bool IsReady() => _ready;
     }
 }

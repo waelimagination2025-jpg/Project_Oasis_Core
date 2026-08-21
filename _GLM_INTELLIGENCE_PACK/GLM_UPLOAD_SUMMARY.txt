@@ -1,0 +1,84 @@
+﻿OASIS GLM 5.2 INTELLIGENCE PACK v5
+==================================
+
+ROOT
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build
+
+TOTAL FILES
+2840
+
+PROJECT INTELLIGENCE
+1
+
+CORE / KERNEL
+70
+
+AI / AGENTS
+0
+
+WORLD / SIMULATION
+1
+
+GAMEPLAY
+2
+
+UI
+1
+
+DATA / SAVE
+0
+
+CONFIGURATION
+0
+
+TESTS
+0
+
+SOURCE SUPPORT
+0
+
+DOCUMENTATION
+8
+
+THIRD PARTY
+2719
+
+OTHER
+38
+
+GLM PRIORITY FILES
+83
+
+GLM BATCHES
+2
+
+MAX BATCH SIZE
+40 MB
+
+MAX FILES PER BATCH
+75
+
+MASTER INVENTORY
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_INTELLIGENCE_PACK\MASTER_INVENTORY.csv
+
+PRIORITY MANIFEST
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_INTELLIGENCE_PACK\GLM_PRIORITY_UPLOAD_MANIFEST.csv
+
+CATEGORY STATISTICS
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_INTELLIGENCE_PACK\CATEGORY_STATISTICS.csv
+
+BATCH DIRECTORY
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\_GLM_INTELLIGENCE_PACK\BATCHES
+
+UPLOAD POLICY
+1. Project intelligence first.
+2. Core/kernel second.
+3. Configuration/manifests third.
+4. Data/save fourth.
+5. Gameplay/world fifth.
+6. AI/agents sixth.
+7. UI seventh.
+8. Tests eighth.
+9. Third-party only when required.
+10. Never upload files over 50 MB.
+11. Never upload generated intelligence-pack files.

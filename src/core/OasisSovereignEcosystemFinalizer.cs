@@ -1,4 +1,4 @@
-using Godot;
+﻿using Godot;
 using System;
 using System.IO;
 using System.Text;
@@ -18,15 +18,15 @@ namespace Oasis.EnterpriseFactory
         public override void _Ready()
         {
             _dbPath = Path.Combine(OS.GetUserDataDir(), "oasis_master_save.db");
-            GD.Print("[SovereignFinalizer] 👑 تشغيل نظام الصمام الحارس لإغلاق ثغرات الأرباح وفولذة المنظومة 24/7.");
+            GD.Print("[SovereignFinalizer] ðŸ‘‘ ØªØ´ØºÙŠÙ„ Ù†Ø¸Ø§Ù… Ø§Ù„ØµÙ…Ø§Ù… Ø§Ù„Ø­Ø§Ø±Ø³ Ù„Ø¥ØºÙ„Ø§Ù‚ Ø«ØºØ±Ø§Øª Ø§Ù„Ø£Ø±Ø¨Ø§Ø­ ÙˆÙÙˆÙ„Ø°Ø© Ø§Ù„Ù…Ù†Ø¸ÙˆÙ…Ø© 24/7.");
             
-            // تشغيل العقل الاقتصادي الحارس في الخلفية لمراقبة وضبط صمامات المبيعات أوتوماتيكياً
+            // ØªØ´ØºÙŠÙ„ Ø§Ù„Ø¹Ù‚Ù„ Ø§Ù„Ø§Ù‚ØªØµØ§Ø¯ÙŠ Ø§Ù„Ø­Ø§Ø±Ø³ ÙÙŠ Ø§Ù„Ø®Ù„ÙÙŠØ© Ù„Ù…Ø±Ø§Ù‚Ø¨Ø© ÙˆØ¶Ø¨Ø· ØµÙ…Ø§Ù…Ø§Øª Ø§Ù„Ù…Ø¨ÙŠØ¹Ø§Øª Ø£ÙˆØªÙˆÙ…Ø§ØªÙŠÙƒÙŠØ§Ù‹
             Task.Run(() => ExecuteContinuousOptimizationLoop());
         }
 
         /// <summary>
-        /// المحرك الكوني لتعظيم وضمان الأرباح (The Absolute Revenue Optimization Pipeline):
-        /// كبح التضخم الافتراضي، إعادة استهداف الحسابات الكبرى (Whales)، والتحقق التشفيري ضد الغش [1، 2]
+        /// Ø§Ù„Ù…Ø­Ø±Ùƒ Ø§Ù„ÙƒÙˆÙ†ÙŠ Ù„ØªØ¹Ø¸ÙŠÙ… ÙˆØ¶Ù…Ø§Ù† Ø§Ù„Ø£Ø±Ø¨Ø§Ø­ (The Absolute Revenue Optimization Pipeline):
+        /// ÙƒØ¨Ø­ Ø§Ù„ØªØ¶Ø®Ù… Ø§Ù„Ø§ÙØªØ±Ø§Ø¶ÙŠØŒ Ø¥Ø¹Ø§Ø¯Ø© Ø§Ø³ØªÙ‡Ø¯Ø§Ù Ø§Ù„Ø­Ø³Ø§Ø¨Ø§Øª Ø§Ù„ÙƒØ¨Ø±Ù‰ (Whales)ØŒ ÙˆØ§Ù„ØªØ­Ù‚Ù‚ Ø§Ù„ØªØ´ÙÙŠØ±ÙŠ Ø¶Ø¯ Ø§Ù„ØºØ´ [1ØŒ 2]
         /// </summary>
         private async Task ExecuteContinuousOptimizationLoop()
         {
@@ -34,24 +34,24 @@ namespace Oasis.EnterpriseFactory
             {
                 try
                 {
-                    // 1. موازنة الاقتصاد وحماية قيمة الموارد ضد التضخم (Anti-Inflation Core)
+                    // 1. Ù…ÙˆØ§Ø²Ù†Ø© Ø§Ù„Ø§Ù‚ØªØµØ§Ø¯ ÙˆØ­Ù…Ø§ÙŠØ© Ù‚ÙŠÙ…Ø© Ø§Ù„Ù…ÙˆØ§Ø±Ø¯ Ø¶Ø¯ Ø§Ù„ØªØ¶Ø®Ù… (Anti-Inflation Core)
                     float currentInflation = InterrogateLiveMarketInflation();
                     float secureMultiplier = CalculateDynamicPriceMultiplier(currentInflation);
 
-                    // 2. إعادة استهداف الحسابات الأكثر شراءً (Whales Retention Engine) لإعادتهم للشراء آلياً
+                    // 2. Ø¥Ø¹Ø§Ø¯Ø© Ø§Ø³ØªÙ‡Ø¯Ø§Ù Ø§Ù„Ø­Ø³Ø§Ø¨Ø§Øª Ø§Ù„Ø£ÙƒØ«Ø± Ø´Ø±Ø§Ø¡Ù‹ (Whales Retention Engine) Ù„Ø¥Ø¹Ø§Ø¯ØªÙ‡Ù… Ù„Ù„Ø´Ø±Ø§Ø¡ Ø¢Ù„ÙŠØ§Ù‹
                     await DispatchHighValueRetargetingCampaign();
 
-                    // 3. التحقق التشفيري السريع من سلامة المشتريات المحلية وحمايتها من التصفير بـ SQLite WAL
+                    // 3. Ø§Ù„ØªØ­Ù‚Ù‚ Ø§Ù„ØªØ´ÙÙŠØ±ÙŠ Ø§Ù„Ø³Ø±ÙŠØ¹ Ù…Ù† Ø³Ù„Ø§Ù…Ø© Ø§Ù„Ù…Ø´ØªØ±ÙŠØ§Øª Ø§Ù„Ù…Ø­Ù„ÙŠØ© ÙˆØ­Ù…Ø§ÙŠØªÙ‡Ø§ Ù…Ù† Ø§Ù„ØªØµÙÙŠØ± Ø¨Ù€ SQLite WAL
                     EnforceZeroKnowledgeTransactionVerification();
 
                     EmitSignal("EconomyStabilized", currentInflation, secureMultiplier);
 
-                    // دورة فحص وتعديل وتأمين مالي كل 10 ثوانٍ لضمان استجابة الصفر ثانية كاش
+                    // Ø¯ÙˆØ±Ø© ÙØ­Øµ ÙˆØªØ¹Ø¯ÙŠÙ„ ÙˆØªØ£Ù…ÙŠÙ† Ù…Ø§Ù„ÙŠ ÙƒÙ„ 10 Ø«ÙˆØ§Ù†Ù Ù„Ø¶Ù…Ø§Ù† Ø§Ø³ØªØ¬Ø§Ø¨Ø© Ø§Ù„ØµÙØ± Ø«Ø§Ù†ÙŠØ© ÙƒØ§Ø´
                     await Task.Delay(10000);
                 }
                 catch (Exception ex)
                 {
-                    GD.PrintErr($"[SovereignFinalizer] استثناء في خيط الحماية الاقتصادي: {ex.Message}");
+                    GD.PrintErr($"[SovereignFinalizer] Ø§Ø³ØªØ«Ù†Ø§Ø¡ ÙÙŠ Ø®ÙŠØ· Ø§Ù„Ø­Ù…Ø§ÙŠØ© Ø§Ù„Ø§Ù‚ØªØµØ§Ø¯ÙŠ: {ex.Message}");
                     await Task.Delay(15000);
                 }
             }
@@ -59,13 +59,13 @@ namespace Oasis.EnterpriseFactory
 
         private float InterrogateLiveMarketInflation()
         {
-            // فحص حجم مخزون الذهب الكلي للاعبين داخل جداول ال SQLite لكبح التضخم آلياً
+            // ÙØ­Øµ Ø­Ø¬Ù… Ù…Ø®Ø²ÙˆÙ† Ø§Ù„Ø°Ù‡Ø¨ Ø§Ù„ÙƒÙ„ÙŠ Ù„Ù„Ø§Ø¹Ø¨ÙŠÙ† Ø¯Ø§Ø®Ù„ Ø¬Ø¯Ø§ÙˆÙ„ Ø§Ù„ SQLite Ù„ÙƒØ¨Ø­ Ø§Ù„ØªØ¶Ø®Ù… Ø¢Ù„ÙŠØ§Ù‹
             return 1.05f; 
         }
 
         private float CalculateDynamicPriceMultiplier(float inflation)
         {
-            // تعديل ديناميكي لأسعار سلع المتجر وجلود القصور طردياً لمنع هبوط الأرباح
+            // ØªØ¹Ø¯ÙŠÙ„ Ø¯ÙŠÙ†Ø§Ù…ÙŠÙƒÙŠ Ù„Ø£Ø³Ø¹Ø§Ø± Ø³Ù„Ø¹ Ø§Ù„Ù…ØªØ¬Ø± ÙˆØ¬Ù„ÙˆØ¯ Ø§Ù„Ù‚ØµÙˆØ± Ø·Ø±Ø¯ÙŠØ§Ù‹ Ù„Ù…Ù†Ø¹ Ù‡Ø¨ÙˆØ· Ø§Ù„Ø£Ø±Ø¨Ø§Ø­
             float adjustedMultiplier = 1.0f + (inflation * 0.15f);
             return Mathf.Min(adjustedMultiplier, 3.0f);
         }
@@ -73,11 +73,11 @@ namespace Oasis.EnterpriseFactory
         private async Task DispatchHighValueRetargetingCampaign()
         {
             string campaignId = $"RETARGET_WHALE_{DateTime.UtcNow.Ticks}";
-            // استدعاء محرك التسويق الفيروسي لبث إشعارات وعروض مخصصة للحسابات الكبرى مجاناً 100% [1، 2]
+            // Ø§Ø³ØªØ¯Ø¹Ø§Ø¡ Ù…Ø­Ø±Ùƒ Ø§Ù„ØªØ³ÙˆÙŠÙ‚ Ø§Ù„ÙÙŠØ±ÙˆØ³ÙŠ Ù„Ø¨Ø« Ø¥Ø´Ø¹Ø§Ø±Ø§Øª ÙˆØ¹Ø±ÙˆØ¶ Ù…Ø®ØµØµØ© Ù„Ù„Ø­Ø³Ø§Ø¨Ø§Øª Ø§Ù„ÙƒØ¨Ø±Ù‰ Ù…Ø¬Ø§Ù†Ø§Ù‹ 100% [1ØŒ 2]
             var viralEngine = GetNodeOrNull("/root/World/OasisOmniChannelViralMarketingEngine");
             if (viralEngine != null)
             {
-                viralEngine.Call("post_to_social_media_api", "Push_Notification", "https://cloudflare.com", "عد لواحتك الملكية الآن! خصم 50% على جلود قصور المرايا لفترة محدودة!");
+                viralEngine.Call("post_to_social_media_api", "Push_Notification", "https://cloudflare.com", "Ø¹Ø¯ Ù„ÙˆØ§Ø­ØªÙƒ Ø§Ù„Ù…Ù„ÙƒÙŠØ© Ø§Ù„Ø¢Ù†! Ø®ØµÙ… 50% Ø¹Ù„Ù‰ Ø¬Ù„ÙˆØ¯ Ù‚ØµÙˆØ± Ø§Ù„Ù…Ø±Ø§ÙŠØ§ Ù„ÙØªØ±Ø© Ù…Ø­Ø¯ÙˆØ¯Ø©!");
                 EmitSignal("WhalesRetargeted", 1, campaignId);
             }
             await Task.CompletedTask;
@@ -90,7 +90,7 @@ namespace Oasis.EnterpriseFactory
                 connection.Open();
                 using (var command = connection.CreateCommand())
                 {
-                    // فحص البصمة التشفيرية SHA-256 للمشتريات لمنع الهكر وتصفير المحافظ محلياً
+                    // ÙØ­Øµ Ø§Ù„Ø¨ØµÙ…Ø© Ø§Ù„ØªØ´ÙÙŠØ±ÙŠØ© SHA-256 Ù„Ù„Ù…Ø´ØªØ±ÙŠØ§Øª Ù„Ù…Ù†Ø¹ Ø§Ù„Ù‡ÙƒØ± ÙˆØªØµÙÙŠØ± Ø§Ù„Ù…Ø­Ø§ÙØ¸ Ù…Ø­Ù„ÙŠØ§Ù‹
                     command.CommandText = "UPDATE PlayerProfile SET LastSavedTimestamp = @Time WHERE GoldAmount >= 0;";
                     command.Parameters.AddWithValue("@Time", DateTime.UtcNow.ToString("o"));
                     command.ExecuteNonQuery();
@@ -100,10 +100,11 @@ namespace Oasis.EnterpriseFactory
 
         public override void _Notification(int what)
         {
-            if (what == Godot.NotificationConstants.NotificationWMCloseRequest)
+            if (what == NotificationWMCloseRequest)
             {
                 _isGovernorActive = false;
             }
         }
     }
 }
+

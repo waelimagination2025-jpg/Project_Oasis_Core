@@ -1,0 +1,341 @@
+﻿
+step014-build-output.txt:3:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Predictiv
+eOasisCacheManager.cs(17,54): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:5:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\SaveSyste
+mManager.cs(10,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:6:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteF
+ractalFactoryEngine.cs(10,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:8:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Dukascopy
+MerchantFintechBridge.cs(38,32): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:9:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisIdem
+potencyWebhook.cs(32,30): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:10:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAcc
+essibilityGovernor.cs(52,32): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:11:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisRat
+eLimiter.cs(37,52): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:12:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicTi
+meAccelerationEngine.cs(11,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:13:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\combat\Cosmic
+FaunaLegionEngine.cs(14,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:14:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisBoo
+tstrapper.cs(15,30): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:15:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSub
+domainRouter.cs(48,37): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:16:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisHyp
+erYieldOptimizationHub.cs(12,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:17:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(16,23): warning CS8618: Non-nullable property 'RecipeId' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:18:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(17,23): warning CS8618: Non-nullable property 'ResultItemId' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:19:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(19,41): warning CS8618: Non-nullable property 'RequiredIngredients' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:20:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Perpetua
+lCosmicFactoryEngine.cs(24,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:21:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(77,35): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:22:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(78,28): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:23:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(115,64): warning CS8601: Possible null reference assignment. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:24:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFr
+actalScreenplayEngine.cs(24,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:25:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSec
+retVault.cs(17,17): warning CS8618: Non-nullable field '_shieldedSystemToken' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:26:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(18,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:27:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(22,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:28:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(27,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:29:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisDlc
+CosmeticsVault.cs(94,28): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:30:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(36,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:31:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(37,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:32:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSav
+eSystemManager.cs(18,17): warning CS8618: Non-nullable field '_sqliteDbConnectionString' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:33:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(9,22): warning CS8618: Non-nullable field '_databaseManager' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:34:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(10,22): warning CS8618: Non-nullable field '_cacheManager' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:35:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(11,22): warning CS8618: Non-nullable field '_fintechBridge' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:36:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(12,22): warning CS8618: Non-nullable field '_viralAggregator' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:37:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(13,22): warning CS8618: Non-nullable field '_factoryEngine' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:38:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPre
+dictiveCacheManager.cs(65,27): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:39:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSta
+teBroker.cs(15,24): warning CS8618: Non-nullable field '_ledgerFilePath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:40:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCos
+micMerchandisingFactory.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:41:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPre
+dictiveCacheManager.cs(84,32): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:42:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Generati
+veCinemaAutopilot.cs(12,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:43:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisQue
+stLedgerSystem.cs(113,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:44:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisGra
+ndHollywoodDirectorEngine.cs(17,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:45:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPre
+miumChildrenBookFactory.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:46:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSov
+ereignMarketOracleEngine.cs(18,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:47:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisDis
+neyCinemaFactoryEngine.cs(17,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:48:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSov
+ereignViralGrowthEngine.cs(18,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:53:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSov
+ereignEcosystemFinalizer.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:54:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmn
+iViralAggregator.cs(13,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:55:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSup
+abaseAuthBridge.cs(24,33): warning CS0414: The field 'OasisSupabaseAuthBridge._supabaseAuthRestApiUrl' is assigned but 
+its value is never used 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:60:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Predicti
+veOasisCacheManager.cs(17,54): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:61:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\SaveSyst
+emManager.cs(10,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:62:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Infinite
+FractalFactoryEngine.cs(10,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:63:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Dukascop
+yMerchantFintechBridge.cs(38,32): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:64:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisIde
+mpotencyWebhook.cs(32,30): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:65:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAcc
+essibilityGovernor.cs(52,32): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:66:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisRat
+eLimiter.cs(37,52): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:67:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicTi
+meAccelerationEngine.cs(11,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:68:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\combat\Cosmic
+FaunaLegionEngine.cs(14,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:69:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisBoo
+tstrapper.cs(15,30): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:70:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSub
+domainRouter.cs(48,37): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:71:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisHyp
+erYieldOptimizationHub.cs(12,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:72:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(16,23): warning CS8618: Non-nullable property 'RecipeId' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:73:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(17,23): warning CS8618: Non-nullable property 'ResultItemId' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:74:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(19,41): warning CS8618: Non-nullable property 'RequiredIngredients' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:75:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Perpetua
+lCosmicFactoryEngine.cs(24,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:76:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(77,35): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:77:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(78,28): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:78:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCra
+ftingRecipeMatrix.cs(115,64): warning CS8601: Possible null reference assignment. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:79:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFr
+actalScreenplayEngine.cs(24,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:80:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSec
+retVault.cs(17,17): warning CS8618: Non-nullable field '_shieldedSystemToken' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:81:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(18,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:82:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(22,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:83:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(27,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:84:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisDlc
+CosmeticsVault.cs(94,28): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:85:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(36,26): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:86:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCre
+dentialProvider.cs(37,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:87:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSav
+eSystemManager.cs(18,17): warning CS8618: Non-nullable field '_sqliteDbConnectionString' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:88:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(9,22): warning CS8618: Non-nullable field '_databaseManager' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:89:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(10,22): warning CS8618: Non-nullable field '_cacheManager' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:90:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(11,22): warning CS8618: Non-nullable field '_fintechBridge' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:91:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(12,22): warning CS8618: Non-nullable field '_viralAggregator' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:92:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisUni
+versalSyncOrchestrator.cs(13,22): warning CS8618: Non-nullable field '_factoryEngine' must contain a non-null value 
+when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:93:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPre
+dictiveCacheManager.cs(65,27): warning CS8625: Cannot convert null literal to non-nullable reference type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:94:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSta
+teBroker.cs(15,24): warning CS8618: Non-nullable field '_ledgerFilePath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:95:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCos
+micMerchandisingFactory.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:96:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPre
+dictiveCacheManager.cs(84,32): warning CS8600: Converting null literal or possible null value to non-nullable type. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:97:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Generati
+veCinemaAutopilot.cs(12,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:98:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisQue
+stLedgerSystem.cs(113,20): warning CS8603: Possible null reference return. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:99:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisGra
+ndHollywoodDirectorEngine.cs(17,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:100:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisPr
+emiumChildrenBookFactory.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:101:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSo
+vereignMarketOracleEngine.cs(18,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:102:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisDi
+sneyCinemaFactoryEngine.cs(17,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:103:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSo
+vereignViralGrowthEngine.cs(18,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:104:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSo
+vereignEcosystemFinalizer.cs(15,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when 
+exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:105:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOm
+niViralAggregator.cs(13,24): warning CS8618: Non-nullable field '_dbPath' must contain a non-null value when exiting 
+constructor. Consider adding the 'required' modifier or declaring the field as nullable. 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:106:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSu
+pabaseAuthBridge.cs(24,33): warning CS0414: The field 'OasisSupabaseAuthBridge._supabaseAuthRestApiUrl' is assigned 
+but its value is never used 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+
+

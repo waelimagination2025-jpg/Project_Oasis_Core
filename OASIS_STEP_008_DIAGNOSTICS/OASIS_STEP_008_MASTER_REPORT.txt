@@ -1,0 +1,59 @@
+﻿============================================================
+PROJECT OASIS
+STEP 008 — GODOT 4.7 API COMPATIBILITY FORENSICS
+============================================================
+
+DATE:
+2026-08-12 06:24:52
+
+PROJECT ROOT:
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build
+
+GODOT:
+4.7.1
+
+DOTNET SDK:
+8.0.424
+
+GODOT.NET.SDK:
+4.7.1
+
+------------------------------------------------------------
+BUILD STATUS
+------------------------------------------------------------
+
+Unique compiler error lines:
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(24,46): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(25,56): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\GenerativeCinemaAutopilot.cs(50,25): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\PerpetualCosmicFactoryEngine.cs(66,37): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(77,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteGameGenerator.cs(11,125): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteGameGenerator.cs(16,30): error CS0246: The type or namespace name 'PCKPacker' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSovereignEcosystemFinalizer.cs(103,25): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniViralAggregator.cs(59,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniViralAggregator.cs(60,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniChannelViralMarketingEngine.cs(102,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj] C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniChannelViralMarketingEngine.cs(103,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj].Count
+
+Environment ambiguity errors:
+3
+
+PCKPacker errors:
+1
+
+NotificationConstants errors:
+3
+
+Variant conversion errors:
+5
+
+------------------------------------------------------------
+ERRORS
+------------------------------------------------------------
+
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(24,46): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(25,56): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\GenerativeCinemaAutopilot.cs(50,25): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\PerpetualCosmicFactoryEngine.cs(66,37): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\DukascopyMerchantFintechBridge.cs(77,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteGameGenerator.cs(11,125): error CS0104: 'Environment' is an ambiguous reference between 'Godot.Environment' and 'System.Environment' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteGameGenerator.cs(16,30): error CS0246: The type or namespace name 'PCKPacker' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSovereignEcosystemFinalizer.cs(103,25): error CS0234: The type or namespace name 'NotificationConstants' does not exist in the namespace 'Godot' (are you missing an assembly reference?) [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniViralAggregator.cs(59,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniViralAggregator.cs(60,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniChannelViralMarketingEngine.cs(102,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniChannelViralMarketingEngine.cs(103,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' [C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+
+============================================================
+END STEP 008
+============================================================

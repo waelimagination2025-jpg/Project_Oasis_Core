@@ -1,0 +1,41 @@
+﻿
+step014-build-output.txt:4:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\InfiniteG
+ameGenerator.cs(16,30): error CS0246: The type or namespace name 'PCKPacker' could not be found (are you missing a 
+using directive or an assembly reference?) 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:7:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Dukascopy
+MerchantFintechBridge.cs(77,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:49:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmn
+iViralAggregator.cs(59,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:50:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmn
+iViralAggregator.cs(60,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:51:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmn
+iChannelViralMarketingEngine.cs(102,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:52:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmn
+iChannelViralMarketingEngine.cs(103,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:108:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Infinit
+eGameGenerator.cs(16,30): error CS0246: The type or namespace name 'PCKPacker' could not be found (are you missing a 
+using directive or an assembly reference?) 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:109:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\Dukasco
+pyMerchantFintechBridge.cs(77,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:110:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOm
+niViralAggregator.cs(59,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:111:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOm
+niViralAggregator.cs(60,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:112:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOm
+niChannelViralMarketingEngine.cs(102,32): error CS0030: Cannot convert type 'Godot.Variant[]' to 'int' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+step014-build-output.txt:113:C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOm
+niChannelViralMarketingEngine.cs(103,27): error CS0030: Cannot convert type 'Godot.Variant[]' to 'byte[]' 
+[C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\Project_Oasis_Core.csproj]
+
+

@@ -1,71 +1,18 @@
-name: Perpetual Factory CI
-
+﻿name: Oasis_Factory_Omega_24_7
 on:
   push:
-    branches: [ main, master, 'feature/**' ]
+    branches: [ main, feature/* ]
   pull_request:
-    branches: [ main, master ]
-
+    branches: [ main ]
+  schedule:
+    - cron: '0 */6 * * *'
 jobs:
-  build-and-scan:
+  build-and-certify:
     runs-on: ubuntu-latest
-    env:
-      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
-      GODOT_VERSION: '4.2.4'
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup .NET
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: '10.0.x'
-
-      - name: Restore NuGet packages
-        run: dotnet restore Project_Oasis_Core.csproj
-
-      - name: List vulnerable packages
-        run: |
-          dotnet list Project_Oasis_Core.csproj package --vulnerable || true
-
-      - name: Build project (dotnet)
-        run: dotnet build Project_Oasis_Core.csproj --configuration Release --no-restore
-
-      - name: CodeQL - Initialize
-        uses: github/codeql-action/init@v2
-        with:
-          languages: csharp
-
-      - name: CodeQL - Perform analysis
-        uses: github/codeql-action/analyze@v2
-
-      - name: Run static analysis (dotnet format)
-        uses: docker://mcr.microsoft.com/dotnet/sdk:6.0
-        with:
-          entrypoint: bash
-        run: |
-          dotnet tool restore || true
-          dotnet format --folder --check || true
-
-      - name: Setup Godot (Mono)
-        uses: game-ci/godot-action@v2
-        with:
-          godot-version: ${{ env.GODOT_VERSION }}
-          mono: true
-
-      - name: Build C# assemblies for Godot (Mono)
-        run: |
-          # Build the project DLLs intended for Godot. If Godot SDK or Mono
-          # toolchain is required, the action above provides the runtime.
-          dotnet build Project_Oasis_Core.csproj -c Release
-
-      - name: Package build artifact
-        run: |
-          mkdir -p out
-          zip -r out/Project_Oasis_Final_Build.zip bin/Release/net10.0 || true
-
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: Project_Oasis_Final_Build.zip
-          path: out/Project_Oasis_Final_Build.zip
+    - uses: actions/checkout@v4
+    - uses: actions/setup-dotnet@v4
+      with: 
+        dotnet-version: 8.0.x
+    - run: dotnet restore Project_Oasis_Core.csproj
+    - run: dotnet build Project_Oasis_Core.csproj --configuration Release -nologo

@@ -1,4 +1,4 @@
-using Godot;
+﻿using Godot;
 using System;
 using System.Text;
 using System.Threading.Tasks;
@@ -7,9 +7,9 @@ namespace Oasis.FinTech
 {
     public enum RevenueRoutingTarget
     {
-        Dukascopy_Swiss_Iban,   // توجيه أموال اليورو وأوروبا إلى سويسرا
-        Payoneer_Global_Account, // توجيه أموال الدولار وأمريكا إلى بايونير
-        Tap_Gulf_Gateway         // توجيه أموال الريال والدرهم والكي نت إلى الخليج (Tap)
+        Dukascopy_Swiss_Iban,   // ØªÙˆØ¬ÙŠÙ‡ Ø£Ù…ÙˆØ§Ù„ Ø§Ù„ÙŠÙˆØ±Ùˆ ÙˆØ£ÙˆØ±ÙˆØ¨Ø§ Ø¥Ù„Ù‰ Ø³ÙˆÙŠØ³Ø±Ø§
+        Payoneer_Global_Account, // ØªÙˆØ¬ÙŠÙ‡ Ø£Ù…ÙˆØ§Ù„ Ø§Ù„Ø¯ÙˆÙ„Ø§Ø± ÙˆØ£Ù…Ø±ÙŠÙƒØ§ Ø¥Ù„Ù‰ Ø¨Ø§ÙŠÙˆÙ†ÙŠØ±
+        Tap_Gulf_Gateway         // ØªÙˆØ¬ÙŠÙ‡ Ø£Ù…ÙˆØ§Ù„ Ø§Ù„Ø±ÙŠØ§Ù„ ÙˆØ§Ù„Ø¯Ø±Ù‡Ù… ÙˆØ§Ù„ÙƒÙŠ Ù†Øª Ø¥Ù„Ù‰ Ø§Ù„Ø®Ù„ÙŠØ¬ (Tap)
     }
 
     public partial class DukascopyMerchantFintechBridge : Node
@@ -17,16 +17,16 @@ namespace Oasis.FinTech
         [Signal] public delegate void MultiChannelTransactionApprovedEventHandler(string platformUsed, string transactionId, float amountUsd);
         [Signal] public delegate void MultiChannelTransactionDeclinedEventHandler(string platformUsed, string errorReason);
 
-        // لوحة التحكم الفوقية للمطور: اختر برمجياً أين تتجه الأرباح الليلة بنقرة زر واحدة
+        // Ù„ÙˆØ­Ø© Ø§Ù„ØªØ­ÙƒÙ… Ø§Ù„ÙÙˆÙ‚ÙŠØ© Ù„Ù„Ù…Ø·ÙˆØ±: Ø§Ø®ØªØ± Ø¨Ø±Ù…Ø¬ÙŠØ§Ù‹ Ø£ÙŠÙ† ØªØªØ¬Ù‡ Ø§Ù„Ø£Ø±Ø¨Ø§Ø­ Ø§Ù„Ù„ÙŠÙ„Ø© Ø¨Ù†Ù‚Ø±Ø© Ø²Ø± ÙˆØ§Ø­Ø¯Ø©
         [Export] public RevenueRoutingTarget ActiveRevenueRoute = RevenueRoutingTarget.Dukascopy_Swiss_Iban;
 
-        // مفاتيح الاتصال والحسابات الفوقية المؤمنة لصفر تكلفة تشغيلية
-        private readonly string _swissIban = Environment.GetEnvironmentVariable("OASIS_SWISS_IBAN") ?? "CH8900700123456789M01";
-        private readonly string _payoneerReceivingId = Environment.GetEnvironmentVariable("OASIS_PAYONEER_RECEIVER") ?? "PAYONEER_USD_RECEIVER_9876543";
+        // Ù…ÙØ§ØªÙŠØ­ Ø§Ù„Ø§ØªØµØ§Ù„ ÙˆØ§Ù„Ø­Ø³Ø§Ø¨Ø§Øª Ø§Ù„ÙÙˆÙ‚ÙŠØ© Ø§Ù„Ù…Ø¤Ù…Ù†Ø© Ù„ØµÙØ± ØªÙƒÙ„ÙØ© ØªØ´ØºÙŠÙ„ÙŠØ©
+        private readonly string _swissIban = System.Environment.GetEnvironmentVariable("OASIS_SWISS_IBAN") ?? "CH8900700123456789M01";
+        private readonly string _payoneerReceivingId = System.Environment.GetEnvironmentVariable("OASIS_PAYONEER_RECEIVER") ?? "PAYONEER_USD_RECEIVER_9876543";
 
         /// <summary>
-        /// خوارزمية التوجيه المالي الذكي (程序 Dynamic Sovereign Revenue Router):
-        /// فحص خيارك النشط، وتمرير الطلب للبوابة المطابقة لمنع عمولات التحويل الصرفي المزدوج
+        /// Ø®ÙˆØ§Ø±Ø²Ù…ÙŠØ© Ø§Ù„ØªÙˆØ¬ÙŠÙ‡ Ø§Ù„Ù…Ø§Ù„ÙŠ Ø§Ù„Ø°ÙƒÙŠ (ç¨‹åº Dynamic Sovereign Revenue Router):
+        /// ÙØ­Øµ Ø®ÙŠØ§Ø±Ùƒ Ø§Ù„Ù†Ø´Ø·ØŒ ÙˆØªÙ…Ø±ÙŠØ± Ø§Ù„Ø·Ù„Ø¨ Ù„Ù„Ø¨ÙˆØ§Ø¨Ø© Ø§Ù„Ù…Ø·Ø§Ø¨Ù‚Ø© Ù„Ù…Ù†Ø¹ Ø¹Ù…ÙˆÙ„Ø§Øª Ø§Ù„ØªØ­ÙˆÙŠÙ„ Ø§Ù„ØµØ±ÙÙŠ Ø§Ù„Ù…Ø²Ø¯ÙˆØ¬
         /// </summary>
         public async Task InitiateSovereignPaymentPipeline(string playerUuid, float costUsd, string assetKey)
         {
@@ -38,14 +38,14 @@ namespace Oasis.FinTech
             string[] headers = null;
             Godot.Collections.Dictionary payload = new Godot.Collections.Dictionary();
 
-            // ميكانيكية تبديل وتوجيه مسارات الأموال الفورية
+            // Ù…ÙŠÙƒØ§Ù†ÙŠÙƒÙŠØ© ØªØ¨Ø¯ÙŠÙ„ ÙˆØªÙˆØ¬ÙŠÙ‡ Ù…Ø³Ø§Ø±Ø§Øª Ø§Ù„Ø£Ù…ÙˆØ§Ù„ Ø§Ù„ÙÙˆØ±ÙŠØ©
             switch (ActiveRevenueRoute)
             {
                 case RevenueRoutingTarget.Payoneer_Global_Account:
                     targetUrl = "https://payoneer.com";
                     headers = new string[] { "Content-Type: application/json", $"X-Payoneer-Account: {_payoneerReceivingId}" };
                     payload.Add("amount", costUsd);
-                    payload.Add("currency", "USD"); // دفع مباشر بالدولار بدون تحويلات
+                    payload.Add("currency", "USD"); // Ø¯ÙØ¹ Ù…Ø¨Ø§Ø´Ø± Ø¨Ø§Ù„Ø¯ÙˆÙ„Ø§Ø± Ø¨Ø¯ÙˆÙ† ØªØ­ÙˆÙŠÙ„Ø§Øª
                     payload.Add("merchant_tx_id", txId);
                     break;
 
@@ -55,8 +55,8 @@ namespace Oasis.FinTech
                     if (string.IsNullOrEmpty(tapToken)) tapToken = Oasis.Core.Security.OasisCredentialProvider.GetSecret("TAP") ?? string.Empty;
                     headers = new string[] { "Content-Type: application/json", $"Authorization: Bearer {tapToken}" };
                     payload.Add("amount", costUsd);
-                    payload.Add("currency", "SAR"); // تحويل آلي للريال والعملات المحلية لتقليل العمولات البينية
-                    payload.Add("source", new Godot.Collections.Dictionary { { "id", "src_all" } }); // دعم Apple Pay و Mada و KNET
+                    payload.Add("currency", "SAR"); // ØªØ­ÙˆÙŠÙ„ Ø¢Ù„ÙŠ Ù„Ù„Ø±ÙŠØ§Ù„ ÙˆØ§Ù„Ø¹Ù…Ù„Ø§Øª Ø§Ù„Ù…Ø­Ù„ÙŠØ© Ù„ØªÙ‚Ù„ÙŠÙ„ Ø§Ù„Ø¹Ù…ÙˆÙ„Ø§Øª Ø§Ù„Ø¨ÙŠÙ†ÙŠØ©
+                    payload.Add("source", new Godot.Collections.Dictionary { { "id", "src_all" } }); // Ø¯Ø¹Ù… Apple Pay Ùˆ Mada Ùˆ KNET
                     payload.Add("reference", new Godot.Collections.Dictionary { { "transaction", txId } });
                     break;
 
@@ -79,15 +79,16 @@ namespace Oasis.FinTech
             if (responseCode == 200 || responseCode == 201)
             {
                 EmitSignal("MultiChannelTransactionApproved", ActiveRevenueRoute.ToString(), txId, costUsd);
-                GD.Print($"[FinTechSovereign] 👑 انتصار مالي! تدفق كاش بقيمة [{costUsd}$] مباشرة إلى قنوات: [{ActiveRevenueRoute}]");
+                GD.Print($"[FinTechSovereign] ðŸ‘‘ Ø§Ù†ØªØµØ§Ø± Ù…Ø§Ù„ÙŠ! ØªØ¯ÙÙ‚ ÙƒØ§Ø´ Ø¨Ù‚ÙŠÙ…Ø© [{costUsd}$] Ù…Ø¨Ø§Ø´Ø±Ø© Ø¥Ù„Ù‰ Ù‚Ù†ÙˆØ§Øª: [{ActiveRevenueRoute}]");
             }
             else
             {
                 EmitSignal("MultiChannelTransactionDeclined", ActiveRevenueRoute.ToString(), $"Server Code: {responseCode}");
-                GD.PrintErr($"[FinTechSovereign] تحذير: رفضت البوابة [{ActiveRevenueRoute}] المعاملة الماليّة. رمز الخطأ: {responseCode}");
+                GD.PrintErr($"[FinTechSovereign] ØªØ­Ø°ÙŠØ±: Ø±ÙØ¶Øª Ø§Ù„Ø¨ÙˆØ§Ø¨Ø© [{ActiveRevenueRoute}] Ø§Ù„Ù…Ø¹Ø§Ù…Ù„Ø© Ø§Ù„Ù…Ø§Ù„ÙŠÙ‘Ø©. Ø±Ù…Ø² Ø§Ù„Ø®Ø·Ø£: {responseCode}");
             }
 
             httpRequest.QueueFree();
         }
     }
 }
+

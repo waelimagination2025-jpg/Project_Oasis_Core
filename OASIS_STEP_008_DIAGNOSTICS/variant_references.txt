@@ -1,0 +1,30 @@
+﻿C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFaunaLegionEngine.cs:40:                 LegionUuid = legionUuid.ToUpperInvariant(),
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFaunaLegionEngine.cs:48:             _activeFaunaLegions.TryAdd(legionUuid.ToUpperInvariant(), newLegion);
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFaunaLegionEngine.cs:58:             if (!_activeFaunaLegions.TryGetValue(legionUuid.ToUpperInvariant(), out var legion))
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFaunaLegionEngine.cs:84:             _activeFaunaLegions[legionUuid.ToUpperInvariant()] = legion;
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\CosmicFaunaLegionEngine.cs:91:             return _activeFaunaLegions.TryGetValue(legionUuid.ToUpperInvariant(), out profile);
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAccessibilityGovernor.cs:60:             cloudSpeechToken = $"TTS_STREAM_{Guid.NewGuid().ToString().Substring(0, 5)}_{textHash.Replace(" ", "_")}".ToUpperInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAiMemoryQueue.cs:36:                 MemoryUuid = $"MEM_{Guid.NewGuid().ToString().Substring(0, 5).ToUpperInvariant()}",
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAntiSsrfFilter.cs:34:                 string hostLower = uri.Host.ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAntiSsrfFilter.cs:51:                 string ipLower = resolvedIpAddress.ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisAutomatedTestSuite.cs:33:             string batchUuid = $"TEST_BATCH_{tier.ToString().ToUpperInvariant()}_{Guid.NewGuid().ToString().Substring(0, 5)}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCredentialProvider.cs:17:             string envName = $"OASIS_TOKEN_{name.ToUpperInvariant()}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisCredentialProvider.cs:35:             string envName = $"OASIS_SECRET_{name.ToUpperInvariant()}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniAgentGovernor.cs:54:                 AgentId = agentId.ToUpperInvariant(),
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniAgentGovernor.cs:60:             _globalAgentRegistry.TryAdd(agentId.ToUpperInvariant(), profile);
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniAgentGovernor.cs:71:             if (!_globalAgentRegistry.TryGetValue(agentId.ToUpperInvariant(), out var agent))
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniAgentGovernor.cs:87:             _globalAgentRegistry[agentId.ToUpperInvariant()] = agent;
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisOmniAgentGovernor.cs:96:             _globalAgentRegistry[agentId.ToUpperInvariant()] = agent;
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisProvenanceLedger.cs:32:             string legalRecordUuid = $"REG_{assetClass.ToString().ToUpperInvariant()}_{Guid.NewGuid().ToString().Substring(0, 6)}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisProvenanceLedger.cs:85:                 return Convert.ToHexString(hashBytes).ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisQaValidationGate.cs:34:             string auditUuid = $"QA_AUDIT_{Guid.NewGuid().ToString().Substring(0, 5).ToUpperInvariant()}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisQaValidationGate.cs:41:             string lowerCaseInput = rawPromptInput.ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisQuestLedgerSystem.cs:35:             string questUuid = $"QUEST_{novelId}_{Guid.NewGuid().ToString().Substring(0, 5)}".ToUpperInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisRefundChargebackLock.cs:37:             string disputeUuid = $"FRAUD_{gateway.ToUpperInvariant()}_{disputeId}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSecretVault.cs:45:                 return Convert.ToHexString(hash).ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSovereignCinemaShieldEngine.cs:44:             string ticketUuid = $"SHIELD_LOCK_{Guid.NewGuid().ToString().Substring(0, 5).ToUpperInvariant()}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSovereignCinemaShieldEngine.cs:72:                 SecurityTicketUuid = $"TICKET_{Guid.NewGuid().ToString().Substring(0, 5).ToUpperInvariant()}",
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSubdomainRouter.cs:55:             string cleanedHost = request.OriginHeaderUrl.Replace("https://", "").Replace("http://", "").Split('/')[0].ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSubdomainRouter.cs:63:             secureForwardingToken = $"ROUTE_STAMP_{targetNode.ToString().ToUpperInvariant()}_{Guid.NewGuid().ToString().Substring(0, 6)}";
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSubdomainRouter.cs:74:             string cleanedDomain = customDomain.ToLowerInvariant();
+C:\Users\User\Desktop\Project_Oasis_Final_Build\Project_Oasis_Final_Build\src\core\OasisSupabaseAuthBridge.cs:41:             string generatedUserUuid = $"USR_{Guid.NewGuid().ToString().Substring(0, 8).ToUpperInvariant()}";
