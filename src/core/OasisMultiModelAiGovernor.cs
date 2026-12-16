@@ -10,7 +10,7 @@ namespace Oasis.Core.AI.Orchestration
         private OasisMultiModelAiGovernor() {}
         public async Task<string> ExecuteControlledInferenceAsync(ControlledAiServiceType s, string p) {
             await Task.Delay(5);
-            return s == ControlledAiServiceType.Dialogue_Branch ? '👑 Welcome to Oasis sandbox.' : 'MOCK_AI_OUTPUT_OK';
+            return s == ControlledAiServiceType.Dialogue_Branch ? "👑 Welcome to Oasis sandbox." : "MOCK_AI_OUTPUT_OK";
         }
     }
 }

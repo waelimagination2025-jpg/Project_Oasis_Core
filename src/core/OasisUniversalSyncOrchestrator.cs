@@ -12,8 +12,8 @@ namespace Oasis.Core.Orchestration.Integration
         private OasisUniversalSyncOrchestrator() {}
         public bool PublishOmniEvent(string t, string b) {
             if (_em || (_states.TryGetValue(t, out var s) && s == OrchestratorState.Circuit_Broken_Emergency)) return false;
-            Console.WriteLine('[MASTER BRAIN] Routed: ' + t); return true;
+            Console.WriteLine("[MASTER BRAIN] Routed: " + t); return true;
         }
-        public void TriggerUniversalEmergencyShutdown() { _em = true; Console.WriteLine('[EMERGENCY] Shutdown active.'); }
+        public void TriggerUniversalEmergencyShutdown() { _em = true; Console.WriteLine("[EMERGENCY] Shutdown active."); }
     }
 }
