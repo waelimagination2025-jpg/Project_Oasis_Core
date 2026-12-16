@@ -1,9 +1,18 @@
-﻿using System;
+using System;
 namespace Oasis.Core.Security.Credentials
 {
     public static class OasisCredentialProvider
     {
-        public static string GetBearerToken(string k) => !string.IsNullOrEmpty(Environment.GetEnvironmentVariable('OASIS_TOKEN_' + k.ToUpper())) ? Environment.GetEnvironmentVariable('OASIS_TOKEN_' + k.ToUpper()) : 'MOCK_SECURE_FALLBACK_FOR_' + k.ToUpper() + '_2026';
-        public static string GetEnvironmentEndpoint(string e, string d) => !string.IsNullOrEmpty(Environment.GetEnvironmentVariable('OASIS_ENDPOINT_' + e.ToUpper())) ? Environment.GetEnvironmentVariable('OASIS_ENDPOINT_' + e.ToUpper()) : d;
+        public static string GetBearerToken(string key)
+        {
+            if (string.IsNullOrWhiteSpace(key)) return string.Empty;
+            return Environment.GetEnvironmentVariable("OASIS_TOKEN_" + key.ToUpperInvariant()) ?? string.Empty;
+        }
+
+        public static string GetEnvironmentEndpoint(string endpoint, string fallback)
+        {
+            if (string.IsNullOrWhiteSpace(endpoint)) return fallback;
+            return Environment.GetEnvironmentVariable("OASIS_ENDPOINT_" + endpoint.ToUpperInvariant()) ?? fallback;
+        }
     }
 }
