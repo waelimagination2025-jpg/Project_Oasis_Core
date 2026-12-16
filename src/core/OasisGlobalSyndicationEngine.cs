@@ -10,7 +10,7 @@ namespace Oasis.Core.Factory.Syndication
         private OasisGlobalSyndicationEngine() {}
         public async Task<string> ExecuteAutonomousPlatformDeploymentAsync(string b, ReleasePlatformChannel t) {
             await Task.Delay(5);
-            return t == ReleasePlatformChannel.Steamworks_Beta ? 'https://steampowered.com' : 'https://pages.dev';
+            return t == ReleasePlatformChannel.Steamworks_Beta ? "https://steampowered.com" : "https://pages.dev";
         }
     }
 }
