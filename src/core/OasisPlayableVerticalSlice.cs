@@ -9,7 +9,7 @@ namespace Oasis.Core.Simulation.VerticalSlice
         private OasisPlayableVerticalSlice() {}
         public async Task<bool> RunPlayableCoreLoopAsync() {
             await Task.Delay(10);
-            Console.WriteLine('[SANDBOX] Menu -> Farm -> Grow -> Harvest -> Quest completed successfully.');
+            Console.WriteLine("[SANDBOX] Menu -> Farm -> Grow -> Harvest -> Quest completed successfully.");
             return true;
         }
     }
